@@ -16,6 +16,8 @@ Bir fotoğrafın gerçek mi, yapay zekâ ürünü mü olduğunu tahmin eden, yer
 
 `Python` `PyTorch` `Transformers` `scikit-learn` `Flask`
 
+<img src="images/realis-sonuc.png" alt="Realis sonuç ekranı: yapay zekâ ile üretilmiş balon görüntüsünün analizi" width="100%">
+
 ### [Kule: Yapay zekâ ajanları için kontrol kulesi](https://github.com/yasincodes33/Kule)
 
 Ekiplerin kodlama ajanlarına görev dağıttığı, riskli işlemleri insan onayına sunan ve yapılanları kayda alan çok kiracılı platform.
